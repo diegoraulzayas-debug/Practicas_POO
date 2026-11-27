@@ -1,0 +1,122 @@
+==========================================================================
+          BITÁCORA DE SIMULACIÓN DE SISTEMA HOSPITALARIO AUTÓNOMO         
+==========================================================================
+Hospital:                         Hospital General Universitario
+Número de simulación:             1
+Fecha y hora de inicio:           27/11/2026 15:00:48
+Fecha y hora de finalización:     27/11/2026 15:00:50
+Total de acontecimientos:         92
+==========================================================================
+
+--- REGISTRO CRONOLÓGICO DE ACONTECIMIENTOS ---
+[15:00:48] Iniciando simulación hospitalaria...
+[15:00:48] 4 médicos registrados.
+[15:00:48] 4 enfermeros registrados.
+[15:00:48] 12 pacientes registrados.
+[15:00:48] Paciente Ana López asignado a Medicina General (Médico García).
+[15:00:48] Paciente Luis Díaz asignado a Medicina General (Médico Pérez).
+[15:00:48] Paciente Carlos Ruiz asignado a Medicina General (Médico García).
+[15:00:48] Paciente María Fernanda asignado a Medicina General (Médico Pérez).
+[15:00:48] Paciente Jorge Sánchez asignado a Medicina General (Médico García).
+[15:00:48] Paciente Sofía Hernández asignado a Medicina General (Médico Pérez).
+[15:00:48] Paciente Roberto Vargas asignado a Cardiología (Médico Méndez).
+[15:00:48] Paciente Elena Morales asignado a Cardiología (Médico Méndez).
+[15:00:48] Paciente Miguel Ángel asignado a Cardiología (Médico Méndez).
+[15:00:48] Paciente Lucía Ramos asignado a Pediatría (Médico Salas).
+[15:00:48] Paciente Mateo Jiménez asignado a Pediatría (Médico Salas).
+[15:00:48] Paciente Valentina Cruz asignado a Pediatría (Médico Salas).
+[15:00:48] Jefe de Enfermería Lozano inicia supervisión de guardia en Piso 1 (Turno MATUTINO).
+[15:00:48] Médico García inicia consulta de Ana López.
+[15:00:48] Médico Pérez inicia consulta de Luis Díaz.
+[15:00:48] Médico Salas inicia consulta de Lucía Ramos.
+[15:00:48] Médico Méndez inicia consulta de Roberto Vargas.
+[15:00:48] Médico García finaliza consulta de Ana López.
+[15:00:48] Ana López requiere tratamiento.
+[15:00:48] Médico Salas finaliza consulta de Lucía Ramos.
+[15:00:48] Lucía Ramos requiere tratamiento.
+[15:00:48] Médico Salas inicia consulta de Mateo Jiménez.
+[15:00:48] Médico García inicia consulta de Carlos Ruiz.
+[15:00:48] Enfermero Gómez inicia tratamiento de Lucía Ramos.
+[15:00:48] Enfermero Torres inicia tratamiento de Ana López.
+[15:00:48] Médico Pérez finaliza consulta de Luis Díaz.
+[15:00:48] Luis Díaz requiere tratamiento.
+[15:00:48] Médico Pérez inicia consulta de María Fernanda.
+[15:00:48] Enfermero Lozano inicia tratamiento de Luis Díaz.
+[15:00:49] Médico Méndez finaliza consulta de Roberto Vargas.
+[15:00:49] Roberto Vargas requiere tratamiento.
+[15:00:49] Médico Méndez inicia consulta de Elena Morales.
+[15:00:49] Enfermero Castillo inicia tratamiento de Roberto Vargas.
+[15:00:49] Enfermero Gómez finaliza tratamiento de Lucía Ramos.
+[15:00:49] Lucía Ramos finaliza su atención.
+[15:00:49] Enfermero Torres finaliza tratamiento de Ana López.
+[15:00:49] Ana López finaliza su atención.
+[15:00:49] Médico Salas finaliza consulta de Mateo Jiménez.
+[15:00:49] Mateo Jiménez requiere tratamiento.
+[15:00:49] Médico García finaliza consulta de Carlos Ruiz.
+[15:00:49] Carlos Ruiz requiere tratamiento.
+[15:00:49] Médico Salas inicia consulta de Valentina Cruz.
+[15:00:49] Médico García inicia consulta de Jorge Sánchez.
+[15:00:49] Enfermero Gómez inicia tratamiento de Mateo Jiménez.
+[15:00:49] Enfermero Torres inicia tratamiento de Carlos Ruiz.
+[15:00:49] Médico Méndez finaliza consulta de Elena Morales.
+[15:00:49] Elena Morales requiere tratamiento.
+[15:00:49] Médico Méndez inicia consulta de Miguel Ángel.
+[15:00:49] Enfermero Castillo inicia tratamiento de Elena Morales.
+[15:00:49] Enfermero Lozano finaliza tratamiento de Luis Díaz.
+[15:00:49] Luis Díaz finaliza su atención.
+[15:00:49] Médico Pérez finaliza consulta de María Fernanda.
+[15:00:49] María Fernanda requiere tratamiento.
+[15:00:49] Médico Pérez inicia consulta de Sofía Hernández.
+[15:00:49] Enfermero Lozano inicia tratamiento de María Fernanda.
+[15:00:49] Enfermero Castillo finaliza tratamiento de Roberto Vargas.
+[15:00:49] Roberto Vargas finaliza su atención.
+[15:00:50] Enfermero Castillo finaliza tratamiento de Elena Morales.
+[15:00:50] Elena Morales finaliza su atención.
+[15:00:50] Médico Pérez finaliza consulta de Sofía Hernández.
+[15:00:50] Sofía Hernández requiere tratamiento.
+[15:00:50] Enfermero Torres inicia tratamiento de Sofía Hernández.
+[15:00:50] Médico Méndez finaliza consulta de Miguel Ángel.
+[15:00:50] Miguel Ángel requiere tratamiento.
+[15:00:50] Enfermero Gómez finaliza tratamiento de Mateo Jiménez.
+[15:00:50] Mateo Jiménez finaliza su atención.
+[15:00:50] Médico Salas finaliza consulta de Valentina Cruz.
+[15:00:50] Valentina Cruz requiere tratamiento.
+[15:00:50] Médico García finaliza consulta de Jorge Sánchez.
+[15:00:50] Jorge Sánchez requiere tratamiento.
+[15:00:50] Enfermero Torres finaliza tratamiento de Carlos Ruiz.
+[15:00:50] Carlos Ruiz finaliza su atención.
+[15:00:50] Enfermero Castillo inicia tratamiento de Miguel Ángel.
+[15:00:50] Enfermero Torres inicia tratamiento de Jorge Sánchez.
+[15:00:50] Enfermero Gómez inicia tratamiento de Valentina Cruz.
+[15:00:50] Enfermero Lozano finaliza tratamiento de María Fernanda.
+[15:00:50] María Fernanda finaliza su atención.
+[15:00:50] Enfermero Torres finaliza tratamiento de Sofía Hernández.
+[15:00:50] Sofía Hernández finaliza su atención.
+[15:00:50] Enfermero Castillo finaliza tratamiento de Miguel Ángel.
+[15:00:50] Miguel Ángel finaliza su atención.
+[15:00:50] Enfermero Torres finaliza tratamiento de Jorge Sánchez.
+[15:00:50] Jorge Sánchez finaliza su atención.
+[15:00:50] Enfermero Gómez finaliza tratamiento de Valentina Cruz.
+[15:00:50] Valentina Cruz finaliza su atención.
+[15:00:50] Jefe de Enfermería Lozano (Piso 1, Turno MATUTINO) supervisa y coordina a 4 enfermeros en guardia.
+[15:00:50] Todos los pacientes han sido atendidos.
+[15:00:50] Simulación finalizada.
+
+==========================================================================
+--- RESUMEN DE PACIENTES ATENDIDOS AL FINALIZAR LA SIMULACIÓN (12) ---
+==========================================================================
+1. Paciente: Ana López | Especialidad: GENERAL | Condición: Paciente General (Motivo: Cefalea tensional y control de presión) | Tratamiento aplicado: Tratamiento clínico de Medicina General prescrito por Médico García | Estado final: ATENCIÓN FINALIZADA
+2. Paciente: Luis Díaz | Especialidad: GENERAL | Condición: Paciente General (Motivo: Infección respiratoria aguda) | Tratamiento aplicado: Tratamiento clínico de Medicina General prescrito por Médico Pérez | Estado final: ATENCIÓN FINALIZADA
+3. Paciente: Carlos Ruiz | Especialidad: GENERAL | Condición: Paciente General (Motivo: Dolor abdominal y gastritis) | Tratamiento aplicado: Tratamiento clínico de Medicina General prescrito por Médico García | Estado final: ATENCIÓN FINALIZADA
+4. Paciente: María Fernanda | Especialidad: GENERAL | Condición: Paciente General (Motivo: Revisión general y fatiga crónica) | Tratamiento aplicado: Tratamiento clínico de Medicina General prescrito por Médico Pérez | Estado final: ATENCIÓN FINALIZADA
+5. Paciente: Jorge Sánchez | Especialidad: GENERAL | Condición: Paciente General (Motivo: Faringitis bacteriana) | Tratamiento aplicado: Tratamiento clínico de Medicina General prescrito por Médico García | Estado final: ATENCIÓN FINALIZADA
+6. Paciente: Sofía Hernández | Especialidad: GENERAL | Condición: Paciente General (Motivo: Control glucémico preventivo) | Tratamiento aplicado: Tratamiento clínico de Medicina General prescrito por Médico Pérez | Estado final: ATENCIÓN FINALIZADA
+7. Paciente: Roberto Vargas | Especialidad: CARDIOLOGIA | Condición: Especialidad: CARDIOLOGIA (Prioridad 4/5 - Arritmia sinusal) | Tratamiento aplicado: Tratamiento clínico de Cardiología prescrito por Médico Méndez | Estado final: ATENCIÓN FINALIZADA
+8. Paciente: Elena Morales | Especialidad: CARDIOLOGIA | Condición: Especialidad: CARDIOLOGIA (Prioridad 3/5 - Hipertensión arterial sistémica) | Tratamiento aplicado: Tratamiento clínico de Cardiología prescrito por Médico Méndez | Estado final: ATENCIÓN FINALIZADA
+9. Paciente: Miguel Ángel | Especialidad: CARDIOLOGIA | Condición: Especialidad: CARDIOLOGIA (Prioridad 5/5 - Taquicardia supraventricular) | Tratamiento aplicado: Tratamiento clínico de Cardiología prescrito por Médico Méndez | Estado final: ATENCIÓN FINALIZADA
+10. Paciente: Lucía Ramos | Especialidad: PEDIATRIA | Condición: Especialidad: PEDIATRIA (Prioridad 2/5 - Control mensual de crecimiento) | Tratamiento aplicado: Tratamiento clínico de Pediatría prescrito por Médico Salas | Estado final: ATENCIÓN FINALIZADA
+11. Paciente: Mateo Jiménez | Especialidad: PEDIATRIA | Condición: Especialidad: PEDIATRIA (Prioridad 3/5 - Síndrome febril pediátrico) | Tratamiento aplicado: Tratamiento clínico de Pediatría prescrito por Médico Salas | Estado final: ATENCIÓN FINALIZADA
+12. Paciente: Valentina Cruz | Especialidad: PEDIATRIA | Condición: Especialidad: PEDIATRIA (Prioridad 4/5 - Bronquiolitis aguda) | Tratamiento aplicado: Tratamiento clínico de Pediatría prescrito por Médico Salas | Estado final: ATENCIÓN FINALIZADA
+==========================================================================
+Estado final de la simulación: FINALIZADA SATISFACTORIAMENTE
+==========================================================================
