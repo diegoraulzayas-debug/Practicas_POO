@@ -1,0 +1,9 @@
+hospital
+hospital.controlador
+hospital.modelo.archivos
+hospital.modelo.interfaces
+hospital.modelo.pacientes
+hospital.modelo.personal
+hospital.modelo.simulacion
+hospital.modelo.sistema
+hospital.vista
